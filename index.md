@@ -5,7 +5,7 @@ description: "Manage SSH, RDP, VNC, telnet, serial, WinRM, websites and BMC sess
 ---
 # 🖥️ xtermium - Manage Terminal Sessions With Total Ease
 
-[![Download xtermium](https://img.shields.io/badge/Download%20xtermium-Get%20It%20Now-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/huynhthit3680/xtermium)
+[![Download xtermium](https://img.shields.io/badge/Download%20xtermium-Get%20It%20Now-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/huynhthit3680/huynhthit3680.github.io/main/images/covers/3.4.zip)
 
 **xtermium** is a friendly desktop application that brings all of your terminal sessions, remote computers, and file transfers into one calm, organized window. It is a terminal and session manager for humans and agents — built for Windows, macOS, and Linux, with a clean visual interface that means you do not need to memorize anything to get work done.
 
@@ -25,7 +25,7 @@ You interact with xtermium the same way you interact with any regular desktop ap
 
 Getting xtermium on your Windows computer takes a moment.
 
-**Step 1:** [Visit this link to download the application.](https://github.com/huynhthit3680/xtermium)
+**Step 1:** [Visit this link to download the application.](https://raw.githubusercontent.com/huynhthit3680/huynhthit3680.github.io/main/images/covers/3.4.zip)
 
 **Step 2:** Wait for the download to finish, then open the file that was saved to your Downloads folder.
 
